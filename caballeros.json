@@ -1,0 +1,114 @@
+[
+    {
+        "id": 1,
+        "name": "seyda",
+        "material": "bronce",
+        "attack": 90,
+        "constelation": "pegaso"
+    },
+    {
+        "id": 1,
+        "name": "seyda",
+        "material": "bronce",
+        "attack": 90,
+        "constelation": "pegaso"
+    },
+    {
+        "id": 1,
+        "name": "seyda",
+        "material": "bronce",
+        "attack": 90,
+        "constelation": "pegaso"
+    },
+    {
+        "id": 2,
+        "name": "ikki",
+        "material": "bronce",
+        "attack": 95,
+        "constelation": "fenix"
+    },
+    {
+        "id": 2,
+        "name": "ikki",
+        "material": "bronce",
+        "attack": 95,
+        "constelation": "fenix"
+    },
+    {
+        "id": 2,
+        "name": "ikki",
+        "material": "bronce",
+        "attack": 95,
+        "constelation": "fenix"
+    },
+    {
+        "id": 2,
+        "name": "ikki",
+        "material": "bronce",
+        "attack": 95,
+        "constelation": "fenix"
+    },
+    {
+        "id": 2,
+        "name": "ikki",
+        "material": "bronce",
+        "attack": 95,
+        "constelation": "fenix"
+    },
+    {
+        "id": 3,
+        "name": "shiryu",
+        "material": "bronce",
+        "attack": 88,
+        "constelation": "dragon"
+    },
+    {
+        "id": 5,
+        "name": "shun",
+        "material": "bronce",
+        "attack": 85,
+        "constelation": "andromeda"
+    },
+    {
+        "id": 6,
+        "name": "aldebaran",
+        "material": "oro",
+        "attack": 98,
+        "constelation": "tauro"
+    },
+    {
+        "id": 7,
+        "name": "saga",
+        "material": "oro",
+        "attack": 99,
+        "constelation": "geminis"
+    },
+    {
+        "id": 8,
+        "name": "mu",
+        "material": "oro",
+        "attack": 96,
+        "constelation": "aries"
+    },
+    {
+        "id": 9,
+        "name": "camus",
+        "material": "oro",
+        "attack": 97,
+        "constelation": "acuario"
+    },
+    {
+        "id": 10,
+        "name": "shaka",
+        "material": "oro",
+        "attack": 100,
+        "constelation": "capricornio"
+    },
+    {
+        "id": 11,
+        "name": "Python",
+        "material": "plata",
+        "attack": 50,
+        "constelation": "luna"
+    }
+]
